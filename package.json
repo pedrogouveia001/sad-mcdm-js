@@ -1,0 +1,14 @@
+{
+  "name": "sad-mcdm-js",
+  "version": "0.1.0",
+  "description": "Multi-Criteria Decision Making Solvers for TypeScript and JavaScript",
+  "main": "dist/solvers.js",
+  "module": "src/solvers.ts",
+  "types": "src/solvers.ts",
+  "scripts": {
+    "build": "tsc"
+  },
+  "author": "Pedro Gouveia <pedrogouveia001@users.noreply.github.com>",
+  "license": "MIT",
+  "type": "module"
+}
